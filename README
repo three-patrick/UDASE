@@ -441,12 +441,4 @@ python inference.py \
     --compute_output
 ```
 
----
 
-## Citation
-
-If you use this repository, please cite the corresponding paper.
-
-For Metis, please also cite:
-
-> Metis: A Foundation Speech Generation Model with Masked Generative Pre-training.
